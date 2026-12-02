@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dining Philosophers - 525K0012</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Dining Philosophers</h1>
+      <div class="student-id">Student ID: 525K0012</div>
+      <p style="color: var(--muted); font-size: 0.95rem;">Resource Contention Simulation</p>
+    </header>
+
+    <div class="instructions">
+      <strong>How to use:</strong>
+      <ul>
+        <li>Click <strong>Make Hungry</strong> on any philosopher. They need <em>both</em> adjacent chopsticks to eat.</li>
+        <li>While a philosopher is eating (5 seconds), the two chopsticks are held. Neighbors must wait.</li>
+        <li>Try making two neighboring philosophers hungry at the same time — only one can eat.</li>
+        <li>Watch the status colors and the event log to see waiting vs. using the resource.</li>
+        <li>Use <strong>Restart</strong> to return everything to the initial state.</li>
+      </ul>
+    </div>
+
+    <div class="philosophers" id="philosophers"></div>
+
+    <div class="chopsticks-panel">
+      <h3>Chopsticks Status</h3>
+      <div class="chopsticks-list" id="chopsticks"></div>
+    </div>
+
+    <div class="controls">
+      <button class="btn-restart" onclick="restart()">🔄 Restart</button>
+    </div>
+
+    <div class="log-panel">
+      <h3>Event Log</h3>
+      <div id="log"></div>
+    </div>
+
+    <footer>
+      Dining Philosophers demo • Student 525K0012 • Concurrency & Resource Sharing
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
